@@ -1,57 +1,37 @@
 # Devesh Kumar
 
-### Computer Vision Engineer | AI/ML | Geospatial & Remote-Sensing Applications
+**Computer Vision Engineer @ Bharat Electronics Limited (Ministry of Defence)**<br>
+Edge AI on NVIDIA Jetson · Object Detection · Segmentation · Geospatial AI
 
-I am a Computer Vision Engineer with experience building practical object detection, image segmentation, change-detection, and geospatial imagery workflows. I currently work with satellite and remote-sensing imagery, combining deep-learning models with GIS tools to solve real-world visual-analysis problems.
+I build vision models that run in the real world, not just in notebooks. For 2.5 years I've developed defense-grade AI perception for drones and UGVs at BEL, taking models from annotation and training to optimized deployment on NVIDIA Jetson with TensorRT. Before that I spent 2+ years at Accenture building API performance analytics and automation.
 
-My earlier experience in quality engineering also gives me a strong foundation in testing, reliability, and structured problem-solving. I am currently deepening my skills in machine learning and production-grade computer vision while building a focused portfolio for Computer Vision and AI/ML engineering roles.
+## What I work on
 
-## Areas of Focus
+- **Object detection:** YOLOv8, including a dual-head YOLOv8n design for adding new classes without full retraining
+- **Segmentation:** SegFormer, U-Net++, FastSAM (point-prompted building footprints)
+- **3D and depth:** Intel RealSense stereo depth, monocular depth estimation
+- **Geometry:** image registration, mosaicking and geo-referencing (SIFT/ORB, RANSAC, homography)
+- **Remote sensing:** Sentinel-2 time series, NDWI, change analysis
+- **Edge deployment:** ONNX, TorchScript, TensorRT, CUDA, Docker on Jetson
 
-- Object detection and instance/semantic segmentation
-- Satellite and remote-sensing image analysis
-- Geospatial AI and large-image processing
-- Vision-language models and prompt-based visual analysis
-- Dataset preparation, annotation, validation, and model evaluation
-- AI-assisted change-detection workflows
+## Featured project: Glacial lake change monitoring with Sentinel-2
 
-## Technical Skills
+An 8-stage pipeline that detects glacial lakes in Arunachal Pradesh and measures their area at 10 m across 11 monsoon seasons (2016–2026), covering 10,144 km².
 
-**Languages:** Python, SQL  
-**Computer Vision & ML:** YOLO, SAM, PyTorch, OpenCV, NumPy  
-**Geospatial:** QGIS, GDAL, Rasterio, GeoTIFF, GeoPackage, Shapefile  
-**Annotation & Data:** CVAT, Label Studio, LabelImg, FiftyOne  
-**Engineering Tools:** Git, GitHub, Docker, Linux, Conda
+- Streams cloud-optimized GeoTIFFs instead of downloading 2,375 scene-dates
+- 1,350 lakes detected; water measured with NDWI, adaptive Otsu thresholding and connected components
+- Quality-control checks for shadow, haze and ice raised R² against a reference inventory from 0.95 to 0.99
+- Validated: 96/96 inventory lakes ≥ 2 ha and 27/27 Central Water Commission lakes detected; area R² ≥ 0.99
 
-## Experience
+## Tech stack
 
-- **Computer Vision / Project Engineer — Bharat Electronics Limited**
-  - Work on computer-vision and geospatial image-analysis workflows involving detection, segmentation, remote-sensing imagery, and AI-assisted analysis.
-- **Quality Engineering Analyst — Accenture**
-  - Worked on software quality, testing, defect analysis, and reliable delivery processes.
-
-## Current Goals
-
-- Build production-ready Computer Vision and Geospatial AI systems
-- Strengthen ML fundamentals, model evaluation, and deployment skills
-- Develop open-source portfolio projects using real-world imagery
-- Explore multimodal and vision-language models for visual intelligence
-
-## Featured Work
-
-I am currently preparing public, well-documented projects in:
-
-- Object detection and segmentation
-- Remote-sensing image analysis
-- Geospatial AI workflows
-- Large-image tiling and inference
-- Vision-language-model applications
+- **CV / ML:** Python · PyTorch · TorchVision · TensorFlow · OpenCV · scikit-learn · YOLOv8 · SegFormer · FastSAM · Deep SORT
+- **Geospatial:** GDAL · Rasterio · GeoPandas · QGIS · STAC · Sentinel-2
+- **Deployment:** NVIDIA Jetson · TensorRT · ONNX · TorchScript · CUDA · Docker · Git · Ubuntu
+- **Data:** Label Studio · Roboflow · FiftyOne
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/devesh-kumar-667006148)
-- [Email](mailto:kumar.devesh1818@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/devesh-kumar-667006148) · kumar.devesh1818@gmail.com
 
----
-
-Open to Computer Vision, AI/ML, and Geospatial AI opportunities in India.
+Open to Computer Vision, ML Engineering and Geospatial AI roles.
